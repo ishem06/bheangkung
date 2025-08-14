@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHEA JESSILAR</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  /* font-family: 'Comic Sans MS', cursive, sans-serif; */ /* Removed custom font */
+  background: linear-gradient(to bottom, #e6ebff, #ccdaff);
+  text-align: center;
+  min-height: 100vh; /* para sakupin buong height */
+  overflow-x: hidden;
+}
+
+main {
+  padding: 20px;
+}
+
+  h1 {
+    font-size: 1.8em;
+    color: #ff4d6d;
+    margin-top: 20px;
+  }
+
+  p {
+    font-size: 1.1em;
+    color: #333;
+    margin: 10px 20px;
+    line-height: 1.4em;
+  }
+
+  .tata {
+    width: 140px;
+    max-width: 70%;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+
+  .hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: -1;
+  }
+
+  .heart {
+    position: absolute;
+    width: 30px;
+    animation: fall 6s linear infinite;
+  }
+
+  @keyframes fall {
+    0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+  }
+
+ .gallery {
+  margin: 20px auto;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%; /* punuin lapad */
+}
+
+  .gallery img {
+    width: 45vw; /* mas responsive sa phone */
+    max-width: 150px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+
+  footer {
+    margin-top: 30px;
+    font-size: 0.95em;
+    color: #666;
+    padding-bottom: 24px;
+  }
+
+  /* Popup */
+  .popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+  }
+
+ .popup-content {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  max-width: 500px; /* mas malapad */
+  width: 90%;
+  display: flex;
+  flex-direction: row; /* para image at text magkatabi */
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.popup-content img {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.popup-message {
+  text-align: justify;
+  color: #333;
+  line-height: 1.4em;
+}
+
+  .close-btn {
+    background: #624dff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+  }
+
+  .scratch-card {
+    position: relative;
+    width: 100%; /* Full width for responsiveness */
+    max-width: 400px; /* Limit size on larger screens */
+    margin: 20px auto;
+  }
+  .scratch-video {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    background: black;
+  }
+  .scratch-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 12px;
+  }
+
+@media (min-width: 200px) {
+  .popup-content {
+    flex-direction: row;
+    gap: 20px;
+    width: auto;
+  }
+  .popup-message {
+    max-width: 140px;
+    text-align: left;
+  }
+}
+
+ /* On bigger screens, side-by-side popup layout */
+ 
+</style>
+
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<img src="taeh.png" alt="Tata BT21" class="tata">
+<p>You’re stronger than you think.<br>
+I believe in you, always. 🌸<br>
+Even if things feel heavy now,<br>
+remember  you’re my favorite person in the world. 💖</p>
+<br>
+<br>
+<br>
+<h2>MY CUTIE WIFEEY</h2>
+<h3>click each photo babe</h3>
+<div class="gallery">
+  <img src="b.jpg" alt="Memory 1" data-message="You know what’s dangerous? You, in front of a camera.
+Because once I start taking pictures, I don’t want to stop.
+And it’s not just because you’re beautiful (which, let’s face it, you are)—it’s because each photo is like a time machine.
+I can go back to that day, hear your laugh, see your goofy faces, and remember exactly why my heart decided you’re the one.
+And honestly? I’m okay with filling my phone storage forever if it means keeping those memories of you.">
+  <img src="h.jpg" alt="Memory 2" data-message="Look at this cutie sipping her BJ — Buko Juice ah HAHAHA. Pero sa puso ko, BJ will always mean Bhea Jessilar — my daily happiness, energy boost, and #1 vitamin since Day 1. Kahit pagod ako, isang lagok lang ng ‘Vitamin BJ’… BOOM! buhay na ulit ako hehe. Walang coconut water ang tatapat sa sweetness mo babe zero calories, 100% love, lifetime supply guaranteed.">
+  <img src="e.jpg" alt="Memory 3" data-message="I just wanna see you smile, because that silly little smile of yours makes my heart do backflips. Seriously, it’s like my daily dose of happy. So if you’re feeling down, I’m here—ready to throw jokes, dance badly, and maybe even sing off-key if it means I get to see those cheeks rise and your eyes light up again.  ">
+  <img src="a.jpg" alt="Memory 4" data-message="Careful staring at Rizal’s painting. I think even him would be jealous of how lucky I am to have you. Lucky for me, I don’t need to be a national hero to get the real-life version of your smile, your laugh, and all the little things that make you so amazing. Paintings are cool, but I’ve got the best view right here—next to you—and I plan on keeping it full of smiles, hugs, and maybe just a tiny bit of obsession with you.">
+</div>
+<br>
+<br>
+<br>
+<h2>Scratch for a surprise babe!</h2>
+<div class="scratch-card">
+ <video class="scratch-video" preload="auto" playsinline muted loop>
+  <source src="Vilat.mp4" type="video/mp4">
+</video>
+
+  <canvas class="scratch-canvas"></canvas>
+</div>
+
+<footer>From me, always your biggest fan 💌</footer>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <img id="popup-img" src="" alt="">
+    <div class="popup-message" id="popup-message"></div>
+    <button class="close-btn" onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<script>
+  // Falling Tata images
+  const heartsContainer = document.querySelector('.hearts');
+  const tataImg = "face.png"; // Tata PNG
+  setInterval(() => {
+    const heart = document.createElement('img');
+    heart.src = tataImg;
+    heart.className = 'heart';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+    heart.style.width = (20 + Math.random() * 20) + 'px';
+    heartsContainer.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+  }, 300);
+
+  // Popup functionality
+  const popup = document.getElementById('popup');
+  const popupImg = document.getElementById('popup-img');
+  const popupMessage = document.getElementById('popup-message');
+
+  document.querySelectorAll('.gallery img').forEach(img => {
+    img.addEventListener('click', () => {
+      popupImg.src = img.src;
+      popupMessage.textContent = img.getAttribute('data-message');
+      popup.style.display = 'flex';
+    });
+  });
+
+  function closePopup() {
+    popup.style.display = 'none';
+  }
+
+  // Close when clicking outside
+  popup.addEventListener('click', (e) => {
+    if (e.target === popup) closePopup();
+  });
+
+ document.querySelectorAll('.scratch-card').forEach(card => {
+  const canvas = card.querySelector('.scratch-canvas');
+  const ctx = canvas.getContext('2d');
+  const video = card.querySelector('.scratch-video');
+
+  let isDrawing = false;
+  let videoPlayed = false;
+  let scratchCount = 0;
+  let totalArea = 0;
+
+  // iOS-friendly settings
+  video.setAttribute('playsinline', '');
+  video.muted = true; // Start muted for autoplay
+  video.loop = true;
+  video.play().catch(() => {}); // Try autoplay
+
+  video.addEventListener('loadedmetadata', resizeCanvas);
+  window.addEventListener('resize', resizeCanvas);
+
+  function resizeCanvas() {
+    canvas.width = video.offsetWidth;
+    canvas.height = video.offsetHeight;
+    ctx.fillStyle = '#cccccc';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    totalArea = canvas.width * canvas.height;
+  }
+
+  function scratch(e) {
+    if (!isDrawing) return;
+
+    const rect = canvas.getBoundingClientRect();
+    const x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+    const y = (e.touches ? e.touches[0].clientY : e.clientY) - rect.top;
+
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.beginPath();
+    ctx.arc(x, y, 18, 0, Math.PI * 2);
+    ctx.fill();
+
+    scratchCount++;
+    if (scratchCount % 8 === 0 && !videoPlayed) {
+      let imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+      let transparentPixels = 0;
+
+      for (let i = 3; i < imgData.data.length; i += 4) {
+        if (imgData.data[i] === 0) transparentPixels++;
+      }
+
+      let percent = (transparentPixels / totalArea) * 100;
+      if (percent > 50) revealVideo();
+    }
+  }
+
+  function revealVideo() {
+    // Force unmute with user gesture (scratch counts)
+    video.muted = false;
+    video.currentTime = 0; // Restart from beginning if needed
+    video.play().catch(() => {});
+    videoPlayed = true;
+
+    // Fade out scratch layer
+    canvas.style.transition = 'opacity 0.8s ease';
+    canvas.style.opacity = 0;
+  }
+
+  // Mouse events
+  canvas.addEventListener('mousedown', () => isDrawing = true);
+  canvas.addEventListener('mouseup', () => isDrawing = false);
+  canvas.addEventListener('mousemove', scratch);
+
+  // Touch events
+  canvas.addEventListener('touchstart', () => isDrawing = true, { passive: true });
+  canvas.addEventListener('touchend', () => isDrawing = false);
+  canvas.addEventListener('touchmove', scratch, { passive: true });
+});
+
+</script>
+
+</body>
+</html>
